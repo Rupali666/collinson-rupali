@@ -1,7 +1,7 @@
 import { test, expect, request } from "@playwright/test";
 
 const apiBaseURL = "https://api.open-meteo.com/v1";
-const activityEndpoint = "/activity-ranking";
+const activityEndpoint = "/activity_ranking";
 
 // Valid cities
 const validCities = ["Mumbai", "Pune", "Bangalore", "Nashik"];
@@ -57,7 +57,7 @@ test.describe("Open-Meteo API - 7-day Activity Ranking", () => {
 });
 
 // ---------------- UI Scenarios ----------------
-const baseURL = "https://example-weather-site.com"; // Replace with real site
+const baseURL = "https://cityweather-site.com"; // Replace with real site
 
 test.describe("Weather Activity UI - Autocomplete Search", () => {
 
